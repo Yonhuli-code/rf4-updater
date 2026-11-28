@@ -1,1 +1,7 @@
-{  "version": "4.0.92",  "url": "https://aka.doubaocdn.com/s/cJ5UkkThJM",  "sha256": "1DE92A56D0C992E8F98672FEC61A47E6937552541801058922968E9F1FA5F0A9",  "size": 41110283,  "notes": "鱼显 0.1 秒采样；来鱼阶段提前显示鱼名；没拿杆时显示未拿杆"}
+{
+    "version": "4.0.100",
+    "url": "https://aka.doubaocdn.com/s/xgiizDJbVV",
+    "sha256": "22F6D8C91DB55B88F50A0D0BA891CF20356C6FBFC14C50A5FA637FC0F7F639B6",
+    "size": 41662152,
+    "notes": "5.0 PC UI 3O：登录页可编辑，鱼护/装备/雷达/功能页已迁移；经典界面保留。"
+}
