@@ -1,7 +1,7 @@
 {
-    "version": "4.0.100",
-    "url": "https://aka.doubaocdn.com/s/xgiizDJbVV",
-    "sha256": "22F6D8C91DB55B88F50A0D0BA891CF20356C6FBFC14C50A5FA637FC0F7F639B6",
-    "size": 41662152,
-    "notes": "5.0 PC UI 3O：登录页可编辑，鱼护/装备/雷达/功能页已迁移；经典界面保留。"
+    "version": "4.0.101",
+    "url": "https://aka.doubaocdn.com/s/pfUrUuu0FU",
+    "sha256": "FDECABE90A381B412F3AFE50CC72CBC4430DADE7A53E7AE55C25BE775D68EA41",
+    "size": 41668000,
+    "notes": "5.0 PC UI 3P：登录页启动链路径可浏览/保存，显示全局快捷键状态；3O 账号/密码/记录继续保留。"
 }
