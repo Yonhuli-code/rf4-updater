@@ -1,11 +1,11 @@
 {
-  "version": "5.1.3",
-  "url": "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe",
+  "version": "5.1.4",
+  "url": "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe"
+    "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe"
   ],
-  "sha256": "D6DAB38FFE6B326D9FFF539AE8F7255BAA654B529D47A977E33DBE93FFCDEECC",
-  "size": 42308692,
-  "notes": "5.1.3：App 下载多源测速（首次下载页 + App 内自更新自动选最快镜像）；修复代理失效报错。"
+  "sha256": "B3BBEA9C538DB7413460D2B429F5E042A0EF4B28E1CAAB8081673A312C830603",
+  "size": 42308456,
+  "notes": "5.1.4：修复运行中白屏卡死（结算页 XP 内存扫描霸占 GIL）；修复单实例互斥失效导致双开。"
 }
