@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RF4 助手 · 手机端下载</title>
+<style>
+body{margin:0;padding:26px 18px;background:#0a0e17;color:#e6edf7;
+ font-family:-apple-system,"Microsoft YaHei UI",sans-serif}
+h1{font-size:20px;margin:0 0 6px}
+p.note{color:#8fa3bf;font-size:13px;line-height:1.7;margin:0 0 20px}
+code{background:#1b2331;padding:2px 6px;border-radius:6px;color:#8fa3bf}
+.best{background:#12261f;border:1px solid #2c7a5b;border-radius:14px;
+ padding:14px 16px;margin-bottom:14px}
+.best b{color:#4ade80}
+.row{background:#141a26;border:1px solid #253041;border-radius:14px;
+ padding:13px 16px;margin-bottom:10px;display:flex;align-items:center;
+ justify-content:space-between;gap:12px}
+.row .nm{font-size:14px;font-weight:600;color:#e6edf7}
+.row .sp{font-size:12px;color:#8fa3bf;margin-top:4px}
+a.btn{display:inline-block;background:#1d6fa8;color:#fff;text-decoration:none;
+ padding:8px 16px;border-radius:10px;font-size:13px;font-weight:600;white-space:nowrap}
+a.btn.fast{background:#2c9c6e}
+.muted{color:#5f7189;font-size:12px}
+</style>
+</head>
+<body>
+<h1>RF4 助手 · 手机端</h1>
+<p class="note">
+ 正在测试各下载源速度，稍等会自动把最快的排到最上面。<br>
+ 点任意「下载」均可安装，装好后打开 App：地址填 <code id="hint">电脑地址:8766</code>，令牌在电脑「设置 → 手机远程」里。
+</p>
+<div id="list" class="muted">正在测速…</div>
+
+<script>
+const FILE = 'rf4-assistant-1.6.apk';
+const GH = 'https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/' + FILE;
+const SOURCES = [
+  {name:'GitHub Pages（主源）', url:'https://yonhuli-code.github.io/rf4-updater/' + FILE},
+  {name:'gh-proxy 加速',       url:'https://gh-proxy.com/' + GH},
+  {name:'GitHub 原始地址',     url:GH}
+];
+
+function probe(item){
+  return new Promise(resolve=>{
+    const t0 = performance.now();
+    const ctl = new AbortController();
+    const timer = setTimeout(()=>ctl.abort(), 6000);
+    fetch(item.url, {headers:{Range:'bytes=0-2047'}, signal:ctl.signal, cache:'no-store'})
+      .then(r=>{ if(!r.ok && r.status!==206) throw new Error('HTTP '+r.status);
+                 return r.arrayBuffer(); })
+      .then(()=>{ clearTimeout(timer); resolve({...item, ms:Math.round(performance.now()-t0)}); })
+      .catch(e=>{ clearTimeout(timer); resolve({...item, ms:99999, err:String(e&&e.message||e)}); });
+  });
+}
+
+(async function(){
+  const results = await Promise.all(SOURCES.map(probe));
+  results.sort((a,b)=>a.ms-b.ms);
+  const ok = results.filter(r=>r.ms<99999);
+  const list = document.getElementById('list');
+  if(!ok.length){ list.innerHTML = '<div class="row"><div><div class="nm">测速失败</div>'+
+    '<div class="sp">网络不通或源暂时不可用，请稍后重试</div></div></div>'; return; }
+  list.className='';
+  list.innerHTML = results.map((r,i)=>{
+    const fast = i===0 && r.ms<99999;
+    const speed = r.ms<99999 ? (r.ms<1000 ? r.ms+' ms' : (r.ms/1000).toFixed(2)+' s') : '不可用';
+    return '<div class="'+(fast?'best':'row')+'">'+
+      '<div><div class="nm">'+(fast?'<b>⚡ 推荐 · </b>':'')+r.name+'</div>'+
+      '<div class="sp">响应 '+speed+'</div></div>'+
+      '<a class="btn'+(fast?' fast':'')+'" href="'+r.url+'" download>下载</a></div>';
+  }).join('') + '<p class="muted">测速只读取文件开头 2KB，不消耗流量；速度为本地实测，仅供参考。</p>';
+})();
+</script>
+</body>
+</html>
