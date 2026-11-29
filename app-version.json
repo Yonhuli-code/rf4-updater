@@ -1,12 +1,12 @@
 {
-  "version": "1.7",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.7.apk",
+  "version": "1.8",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.8.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.7.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.7.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.8.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.8.apk"
   ],
-  "sha256": "01d9f5689b912a7bc06de76739c38a38a5072e570546cb19ebbd759161e767c0",
-  "size": 6541346,
-  "notes": "App v1.7：下载多源测速、失败自动切换镜像"
+  "sha256": "987e8fe8a60117547cc540f7846743fb3991c0512ea1a7a4f86e6f08406c75a8",
+  "size": 6542354,
+  "notes": "App v1.8：通知栏常驻显示雷达状态（几杆等鱼/溜鱼），去掉咬口/上鱼弹窗推送"
 }
