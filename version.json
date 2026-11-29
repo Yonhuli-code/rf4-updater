@@ -5,7 +5,7 @@
     "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.1.exe",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.1.exe"
   ],
-  "sha256": "6A6DF097EE9993549D6CB19A765D1A8B1787BE9B90431A0B6AB00503357CC0C6",
-  "size": 42302110,
-  "notes": "5.1.1 手机远程内置：五页 App 一键自更新、电脑状态、弹窗提醒；外置更新器已不需要。修复检查更新的代理失效报错。"
+  "sha256": "C290CCDAB9AD3FFCEFF00F4D9900C6407C7DE0A045ADFF85700F774ECE756D55",
+  "size": 42308731,
+  "notes": "5.1.1 手机远程内置：五页 App 一键自更新、电脑状态、弹窗提醒；新增首次下载 App 公网直链按钮；修复检查更新的代理失效报错。"
 }
