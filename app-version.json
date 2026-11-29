@@ -1,12 +1,12 @@
 {
-  "version": "1.8",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.8.apk",
+  "version": "1.9",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.9.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.8.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.8.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.8.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.9.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.9.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.9.apk"
   ],
-  "sha256": "987e8fe8a60117547cc540f7846743fb3991c0512ea1a7a4f86e6f08406c75a8",
-  "size": 6542354,
-  "notes": "App v1.8：通知栏常驻显示雷达状态（几杆等鱼/溜鱼），去掉咬口/上鱼弹窗推送"
+  "sha256": "f7628d7532816eed11186939593f29409f242ab7375f3105b905de55cd96a808",
+  "size": 6543282,
+  "notes": "App v1.9：修复下载完成后不弹安装（补安装权限+未知来源引导），授权后自动继续安装"
 }
