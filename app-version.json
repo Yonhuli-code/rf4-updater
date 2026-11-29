@@ -1,10 +1,12 @@
 {
-  "version": "1.6",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.6.apk",
+  "version": "1.7",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.7.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.6.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.6.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.7.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.7.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.7.apk"
   ],
-  "sha256": "481a67f9ec60d1b91c4e63b62f02d27b74b46baf6cdd7ce8a4ca5dca9eae4041",
-  "notes": "App 内一键自更新"
+  "sha256": "01d9f5689b912a7bc06de76739c38a38a5072e570546cb19ebbd759161e767c0",
+  "size": 6541346,
+  "notes": "App v1.7：下载多源测速、失败自动切换镜像"
 }
