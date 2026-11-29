@@ -1,11 +1,11 @@
 {
-  "version": "5.1.2",
-  "url": "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.2.exe",
+  "version": "5.1.3",
+  "url": "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.2.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.2.exe"
+    "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.3.exe"
   ],
-  "sha256": "D652F92511FDFEB4657644E8C01F2F8C5065E30B0C276C58514BFBF415094215",
-  "size": 42307103,
-  "notes": "5.1.2：新增首次下载 App 公网直链按钮；修复检查更新的代理失效报错（WinError 10061）；多源下载测速自动切换。"
+  "sha256": "D6DAB38FFE6B326D9FFF539AE8F7255BAA654B529D47A977E33DBE93FFCDEECC",
+  "size": 42308692,
+  "notes": "5.1.3：App 下载多源测速（首次下载页 + App 内自更新自动选最快镜像）；修复代理失效报错。"
 }
