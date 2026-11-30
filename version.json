@@ -1,11 +1,11 @@
 {
-  "version": "5.1.4",
-  "url": "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe",
+  "version": "5.1.5",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/RF4%E5%8A%A9%E6%89%8B_v5.1.4.exe"
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe",
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe"
   ],
-  "sha256": "B3BBEA9C538DB7413460D2B429F5E042A0EF4B28E1CAAB8081673A312C830603",
-  "size": 42308456,
-  "notes": "5.1.4：修复运行中白屏卡死（结算页 XP 内存扫描霸占 GIL）；修复单实例互斥失效导致双开。"
+  "sha256": "3BA00006786BA7D7EDE38388196527AEE45FF3C7579BFA0B992B7D7091DC7E50",
+  "size": 42679237,
+  "notes": "5.1.5：切页重影/卡顿修复（页面常驻 + 非当前页移出裁剪区，切页只动进出的 2 页，不再逐控件重绘）；鱼获记录与小时页改纯文字表格（去掉 sparkline/柱状图，行池复用）；移除船票模块；切页数据填充延后一帧，连点不排队。"
 }

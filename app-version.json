@@ -1,12 +1,12 @@
 {
-  "version": "1.9",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.9.apk",
+  "version": "2.0",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.0.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-1.9.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.9.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-1.9.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.0.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.0.apk"
   ],
-  "sha256": "f7628d7532816eed11186939593f29409f242ab7375f3105b905de55cd96a808",
-  "size": 6543282,
-  "notes": "App v1.9：修复下载完成后不弹安装（补安装权限+未知来源引导），授权后自动继续安装"
+  "sha256": "9fa76fb432bb6ee5c0af85a49990dc77369b00507b70b26e06b62d6122672f25",
+  "size": 6566817,
+  "notes": "App v2.0：修复锁屏/切到后台后通知栏不刷新（前台服务持唤醒锁 + 电池白名单引导 + 被冻结后自动补刷）；通知展开显示每根杆的出线/深度/状态，断线保留最后状态；设置页新增「后台保活」入口。"
 }
