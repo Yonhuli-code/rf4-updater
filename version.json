@@ -1,11 +1,11 @@
 {
-  "version": "5.1.5",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe",
+  "version": "5.2.1",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.1/RF4-Assistant-5.2.1.exe",
   "mirrors": [
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe",
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.1.5/RF4-Assistant-5.1.5.exe"
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.1/RF4-Assistant-5.2.1.exe",
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.1/RF4-Assistant-5.2.1.exe"
   ],
-  "sha256": "3BA00006786BA7D7EDE38388196527AEE45FF3C7579BFA0B992B7D7091DC7E50",
-  "size": 42679237,
-  "notes": "5.1.5：切页重影/卡顿修复（页面常驻 + 非当前页移出裁剪区，切页只动进出的 2 页，不再逐控件重绘）；鱼获记录与小时页改纯文字表格（去掉 sparkline/柱状图，行池复用）；移除船票模块；切页数据填充延后一帧，连点不排队。"
+  "sha256": "D585F7A44C91F35E551B0BF9ABD6283145F0965001F836CF4022A841E5461822",
+  "size": 42715533,
+  "notes": "5.2.1：修复「助手卡死 / 未响应」。根因是监控主循环里相似度命中分支没有间隔限制 —— 停在登录页时整页模板相似度恒 ≥0.50，命中后每 200ms 就调一次完整判定，而完整判定要抓 1936×1041 图 + 约 35 次多尺度 FFT + OCR，单次约 0.7 秒，实际 1~1.3Hz 连跑把 GIL 占满，Tk 主线程抢不到执行权。修法：新增 _sim_hit_gap()（纯监控 60 秒 / 已武装 2 秒）+ _full_cycle 入口自愈闸门（5 秒内非 force 超 4 次即丢弃）+ 该日志按时间戳 60 秒节流。同时包含 5.2.0 的内存登录：用 IL2CPP 场景类实例判定是否在登录页（不再截图+模板+OCR），只往游戏窗口投递一次 WM_LBUTTONDOWN/UP 提交登录（不抢前台、不动鼠标），点击连续 2 次没进游戏会退回填表+前台点击兜底。"
 }
