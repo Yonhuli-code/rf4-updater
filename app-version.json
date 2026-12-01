@@ -1,12 +1,12 @@
 {
-  "version": "2.2",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.2.apk",
+  "version": "2.3",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.3.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.2.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.2.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.2.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.3.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.3.apk"
   ],
-  "sha256": "df605ff89d708f42d7ade6cd1d614e2cc7ffada74c39dd746160f1083d0891e7",
-  "size": 6555522,
-  "notes": "App v2.2：修复「切换一次页面就重新连接一次」。连接改由应用级单例 BridgeStore 统一持有，页面用 add+show/hide 常驻、切换只换显示不重建、不再各自发请求；心跳按接口频率分级（实时 1.2s / 其余 4~8s），单次失败保持在线不闪状态，连续 3 次才提示重连、8 次才离线；OkHttp 连接池跨页面复用 TCP。含 v2.1 的今日卖鱼银币 / 小时明细等统计。"
+  "sha256": "8967fc1c0041df4f931bf5950af1f589325178f0ed92d4803b5414b9743672aa",
+  "size": 6564928,
+  "notes": "2.3：新增「操作」页 —— 登录游戏 / 退出游戏 / 定时任务 / 安全启动器选择 / 数据维护全部集中在此；设置页只保留 App 相关（连接、提醒、更新、关于）。修复鱼护记录显示未来时间（配合 PC 5.4.1）。"
 }

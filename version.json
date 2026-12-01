@@ -1,11 +1,11 @@
 {
-  "version": "5.3.0",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe",
+  "version": "5.4.1",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.1/RF4-Assistant-5.4.1.exe",
   "mirrors": [
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe",
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.1/RF4-Assistant-5.4.1.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.1/RF4-Assistant-5.4.1.exe"
   ],
-  "sha256": "33A4D85ED0020AD468E1D6FF2144B62AC149A401FB11AA229B235187446FBB18",
-  "size": 42721023,
-  "notes": "5.3.0：修复登录链与卖鱼记账。①翁子（2.85V 免卡密）冷启动实测可达 90 秒，新增 90 秒启动保护窗口，期间只显示进度、绝不 taskkill；总超时 240→480 秒；子进程在但窗口未画出最多延长两次等待，解决「点登录游戏打不开游戏」。②弹 Steam 时只等翁子新拉起的 Steam 关闭后打开 RF4 安全启动器；不弹 Steam 时游戏进程+窗口在就直接进入登录监控，不再重复启动第二份 exe；错误窗口会被 OCR 识别「确定」自动关掉。含 5.2.8（IPv6 双栈/域名直连）与 5.2.9 修复。③卖鱼银币待确认有效期 120→900 秒，超时不再静默丢弃而是落一条未确认回执，重启助手后仍能读回，修复「卖鱼记录第二次打开就没了」。"
+  "sha256": "378f2f470b6696dc9ab549c3583ebd5d209809374eca212e857755226e4840be",
+  "size": 42760454,
+  "notes": "5.4.1：修复手机端鱼护记录显示未来时间，并新增手机操作接口。\n①游戏侧时钟比系统快约 4 分钟，鱼护内存 caught_at 未做钳制直接透传，导致手机显示 16:20 而实际 16:18。现在源头与手机桥双重钳制，超过系统时间 2 秒一律修正。\n②新增手机端「退出游戏」（先暂停自动登录再关游戏进程，避免被登录链重新拉起）与「安全启动器选择」入口，均带令牌鉴权 + 电脑端二次确认。\n③历史 5.4.0：翁子配置迁移 + 自动钓鱼页；5.3.0：登录链 90 秒保护 + 错误弹窗自动关 + 卖鱼银币不丢。"
 }
