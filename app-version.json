@@ -1,12 +1,12 @@
 {
-  "version": "2.0",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.0.apk",
+  "version": "2.1",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.1.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.0.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.0.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.0.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.1.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.1.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.1.apk"
   ],
-  "sha256": "9fa76fb432bb6ee5c0af85a49990dc77369b00507b70b26e06b62d6122672f25",
-  "size": 6566817,
-  "notes": "App v2.0：修复锁屏/切到后台后通知栏不刷新（前台服务持唤醒锁 + 电池白名单引导 + 被冻结后自动补刷）；通知展开显示每根杆的出线/深度/状态，断线保留最后状态；设置页新增「后台保活」入口。"
+  "sha256": "dc4f4ad0a0e541bca740ba1af5f1d2b52d14d12aba5ce8203668492eb743ac1f",
+  "size": 6550138,
+  "notes": "App v2.1：「记录」页新增「今日卖鱼」独立卡（当天卖出多少银币 + 今日卖出条数 + 最近一笔），并在近 8 小时柱状图下新增「小时明细」表，每小时同时给出 上鱼数 / 经验 / 银币（倒序最多 12 段）。含 v2.0 的后台通知保活修复。"
 }
