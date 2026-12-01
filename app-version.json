@@ -1,12 +1,12 @@
 {
-  "version": "2.4",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.4.apk",
+  "version": "2.5",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.5.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.4.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.4.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.4.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.5.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.5.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.5.apk"
   ],
-  "sha256": "0d0df6082fcf78dcce46cee00e6852d817e22e50fed033325f58eb383f5448bb",
-  "size": 6565988,
-  "notes": "2.4：修复 2.3 启动即闪退。Material 底部导航栏硬上限 5 项，2.3 放了 6 个底部 tab（新增「操作」页），启动时加载第 6 项直接抛异常。本版改为自定义 6 格导航，六个页面（总览/雷达/鱼护/记录/操作/设置）全部保留。已装 2.3 打不开的，请用浏览器打开下载页直接安装本包（App 内更新用不了）。"
+  "sha256": "3655a34ee00166ad53d5e3c2c331122ca9ba822095e490b28a89bc5162ad164e",
+  "size": 6564708,
+  "notes": "2.5：鱼获记录改为日志直写，手机端不再渲染逐条列表。\n① 鱼获页只显示总条数 / 总重 / 经验 / 星鱼 / 蓝冠 / 今日卖鱼 + 小时曲线，去掉「鱼种 TOP」和「最近上鱼」列表 —— 这两块要遍历所有行、重建大量 View。\n② 鱼获接口只拉 limit=1 的汇总（实测 128KB → 4KB），刷新间隔 4s → 8s。\n③ 切页仍走常驻 Fragment + show/hide，不重连、不重建。\n历史：2.4 修 6 项底部导航闪退（Material 上限 5 项）。"
 }

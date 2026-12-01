@@ -1,11 +1,11 @@
 {
-  "version": "5.4.4",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe",
+  "version": "5.5.0",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe"
   ],
-  "sha256": "7b184fa54a6ee9cfe29ffe8b33fbef381ae114e36f88c900269b31374c19689c",
-  "size": 42765196,
-  "notes": "5.4.4：修复启动翁子后助手认不出「一键启动」按钮、不点一键启动的问题。\n根因：Windows OCR 对翁子界面那行小号蓝字识别不稳，现场把「一键启动」读成「一褳启动」（键→褳形近字），甚至整段读到空；旧的精确子串匹配一个都不命中 → 按钮判为未识别 → 登录链试 5 次跳过、不点一键启动。\n本版：① 短文本用特征字符容错匹配（启+动 / 一+启；停+挂 / 挂+机），形近字也能认；② OCR 读空或匹配不上时，灰度+自动对比度+放大再认一次，救回浅色小字；③ 长文本（抓串图/日志行）一律不认，避免误判。带配置开关 tolerant_match。\n历史：5.4.3 修遮挡时内存判定失效不登录；5.4.2 修游戏 Fatal Error 弹窗；5.4.1 鱼护时间修复 + 手机操作接口；2.4 修手机端导航闪退。"
+  "sha256": "ae7211a70fcc7a5a0d39837ecc75f8930a5d09679d8a55e65f33cec170af532f",
+  "size": 42122412,
+  "notes": "5.5.0：按需求移除鱼种库、装备库、自动钓鱼三块功能，并压低内存／切页开销。\n① 左侧导航从 8 页精简到 5 页（总览 / 自动登录 / 鱼获 / 雷达 / 设置），相关页面、数据（4.2MB 装备目录）、模型样例与后台线程全部删除。\n② 剩余页面改为懒构建：启动只建「总览 + 自动登录」，鱼获/雷达/设置首次进入才建，启动内存实测从 105MB 降到 82MB（源码态），切换过的页不会再反复重建。\n③ 鱼获记录改为日志直写：每条鱼获直接追加 data/fishing-log.jsonl，界面不再渲染逐条记录列表，只保留条数/总重/达标/星鱼/蓝冠/经验等汇总 + 底栏「导出 CSV」。\n④ 手机端同步：鱼获页只拉 limit=1 的汇总（原来每次 300 条、128KB），不再渲染列表；网页轮询从 1s 放宽到 2s，后台标签页暂停拉取 —— 切页与滚动明显顺了。\n历史：5.4.4 修翁子一键启动 OCR；5.4.3 修遮挡时不自动登录；5.4.2 修游戏 Fatal Error 弹窗。"
 }
