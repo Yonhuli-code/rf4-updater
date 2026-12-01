@@ -1,11 +1,11 @@
 {
-  "version": "5.4.3",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe",
+  "version": "5.4.4",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.4/RF4-Assistant-5.4.4.exe"
   ],
-  "sha256": "bcc0c7ddb625ab8574fb1bb84336b502910d46ba73b9fde1b2f7b0d092fb9984",
-  "size": 42763066,
-  "notes": "5.4.3：修复游戏被其他窗口完全遮挡时停在登录页、助手不自动点登录的问题。\n根因：内存场景判定 scene_mem 偶发扫不到 LoginSceneController → 判为 unknown，_on_login_screen 返回 None，导致主循环与 check_vision 都不触发 post_click，尽管画面明明是登录页（账号密码已填、无弹窗）、PostMessage 点击本不受遮挡影响。\n本版在内存判定给不出结论时，用抗遮挡的 PrintWindow 画面判定兜底确认登录页（实测 cover=1.0 仍能抓到），确认后照常投递登录点击；带 3 秒节流与配置开关，稳态不额外耗 CPU。内存给出 login/in_game 硬结论时仍以内存为准，零回归。\n历史：5.4.2 修游戏 Fatal Error 弹窗卡登录；5.4.1 鱼护时间修复 + 手机操作接口；2.4 修手机端底部导航 6 项闪退。"
+  "sha256": "7b184fa54a6ee9cfe29ffe8b33fbef381ae114e36f88c900269b31374c19689c",
+  "size": 42765196,
+  "notes": "5.4.4：修复启动翁子后助手认不出「一键启动」按钮、不点一键启动的问题。\n根因：Windows OCR 对翁子界面那行小号蓝字识别不稳，现场把「一键启动」读成「一褳启动」（键→褳形近字），甚至整段读到空；旧的精确子串匹配一个都不命中 → 按钮判为未识别 → 登录链试 5 次跳过、不点一键启动。\n本版：① 短文本用特征字符容错匹配（启+动 / 一+启；停+挂 / 挂+机），形近字也能认；② OCR 读空或匹配不上时，灰度+自动对比度+放大再认一次，救回浅色小字；③ 长文本（抓串图/日志行）一律不认，避免误判。带配置开关 tolerant_match。\n历史：5.4.3 修遮挡时内存判定失效不登录；5.4.2 修游戏 Fatal Error 弹窗；5.4.1 鱼护时间修复 + 手机操作接口；2.4 修手机端导航闪退。"
 }
