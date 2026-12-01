@@ -1,11 +1,11 @@
 {
-  "version": "5.5.0",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe",
+  "version": "5.5.1",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.0/RF4-Assistant-5.5.0.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe"
   ],
-  "sha256": "ae7211a70fcc7a5a0d39837ecc75f8930a5d09679d8a55e65f33cec170af532f",
-  "size": 42122412,
-  "notes": "5.5.0：按需求移除鱼种库、装备库、自动钓鱼三块功能，并压低内存／切页开销。\n① 左侧导航从 8 页精简到 5 页（总览 / 自动登录 / 鱼获 / 雷达 / 设置），相关页面、数据（4.2MB 装备目录）、模型样例与后台线程全部删除。\n② 剩余页面改为懒构建：启动只建「总览 + 自动登录」，鱼获/雷达/设置首次进入才建，启动内存实测从 105MB 降到 82MB（源码态），切换过的页不会再反复重建。\n③ 鱼获记录改为日志直写：每条鱼获直接追加 data/fishing-log.jsonl，界面不再渲染逐条记录列表，只保留条数/总重/达标/星鱼/蓝冠/经验等汇总 + 底栏「导出 CSV」。\n④ 手机端同步：鱼获页只拉 limit=1 的汇总（原来每次 300 条、128KB），不再渲染列表；网页轮询从 1s 放宽到 2s，后台标签页暂停拉取 —— 切页与滚动明显顺了。\n历史：5.4.4 修翁子一键启动 OCR；5.4.3 修遮挡时不自动登录；5.4.2 修游戏 Fatal Error 弹窗。"
+  "sha256": "112dc681c95a9640138f83fe34d00be830ac0916a606cb39339e04e122c6cc88",
+  "size": 42116021,
+  "notes": "5.5.1：总览页按需求精简。\n移除「运行链路 / 本次记录 / 累计经验 / 鱼获节奏 / 快捷入口（浮窗·自动化·数据·本地）/ 最近上鱼」，「个人信息」放大到原运行链路的位置与尺寸（421x336），改为 2x2 网格显示等级 / 星数 / 银币 / 金币，银币金币带完整数值小字，右上角显示「实时 / 等待游戏」状态。\n保留「本次在线」小卡（时长 + 登录成功次数）。\n数据仍由后台线程从游戏内存只读采样（每 1 秒刷新），读不到时保留上一次的值。\n历史：5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
 }
