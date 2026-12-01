@@ -1,11 +1,11 @@
 {
-  "version": "5.5.1",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe",
+  "version": "5.5.2",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.1/RF4-Assistant-5.5.1.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe"
   ],
-  "sha256": "112dc681c95a9640138f83fe34d00be830ac0916a606cb39339e04e122c6cc88",
-  "size": 42116021,
-  "notes": "5.5.1：总览页按需求精简。\n移除「运行链路 / 本次记录 / 累计经验 / 鱼获节奏 / 快捷入口（浮窗·自动化·数据·本地）/ 最近上鱼」，「个人信息」放大到原运行链路的位置与尺寸（421x336），改为 2x2 网格显示等级 / 星数 / 银币 / 金币，银币金币带完整数值小字，右上角显示「实时 / 等待游戏」状态。\n保留「本次在线」小卡（时长 + 登录成功次数）。\n数据仍由后台线程从游戏内存只读采样（每 1 秒刷新），读不到时保留上一次的值。\n历史：5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
+  "sha256": "10f666425d5dc939fb75e6e11271c8f392e033b684b024b1646d0fc729f04fdd",
+  "size": 42110730,
+  "notes": "5.5.2：按需求继续精简四个页面。\n自动登录：移除「仅本机·不经过远程服务」「凭据只保存在本机配置」两处说明、「本次会话」实时在线卡、「启动流程」步骤条；登录记录上移到启动流程的位置；在线保护改为与定时三行同宽右对齐（标注“小时”）。\n雷达：移除「屏幕坐标」整卡与「始终显示在最上层」开关，浮窗位置沿用上次拖动的位置；「显示」卡移到左列补白，滑块铺满，预览说明补全。\n鱼获：记录页改成 Excel 风格表格（上鱼时间 / 总量 / 达标 / 经验，按小时汇总），固定 16 行只改文字不重建控件，底部保留合计与星蓝统计；逐条明细仍写 fishing-log.jsonl。\n设置：移除自动入户卡下的 4 行编号说明与右下角诊断包提示，卡片高度回收。\n历史：5.5.1 总览精简；5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
 }
