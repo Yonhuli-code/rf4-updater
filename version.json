@@ -1,11 +1,11 @@
 {
-  "version": "5.5.2",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe",
+  "version": "5.5.3",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.2/RF4-Assistant-5.5.2.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe"
   ],
-  "sha256": "10f666425d5dc939fb75e6e11271c8f392e033b684b024b1646d0fc729f04fdd",
-  "size": 42110730,
-  "notes": "5.5.2：按需求继续精简四个页面。\n自动登录：移除「仅本机·不经过远程服务」「凭据只保存在本机配置」两处说明、「本次会话」实时在线卡、「启动流程」步骤条；登录记录上移到启动流程的位置；在线保护改为与定时三行同宽右对齐（标注“小时”）。\n雷达：移除「屏幕坐标」整卡与「始终显示在最上层」开关，浮窗位置沿用上次拖动的位置；「显示」卡移到左列补白，滑块铺满，预览说明补全。\n鱼获：记录页改成 Excel 风格表格（上鱼时间 / 总量 / 达标 / 经验，按小时汇总），固定 16 行只改文字不重建控件，底部保留合计与星蓝统计；逐条明细仍写 fishing-log.jsonl。\n设置：移除自动入户卡下的 4 行编号说明与右下角诊断包提示，卡片高度回收。\n历史：5.5.1 总览精简；5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
+  "sha256": "878d17c72c0b2c243f2f7313c7c8a5e715211d8bab8c7278ec8ac9bf338def8e",
+  "size": 42109853,
+  "notes": "5.5.3：手机远程面板精简 + 鱼获记录改为逐条显示。\n手机远程：移除端口右侧说明、「打开手机页面」、「打开手机下载页」「复制下载地址」「关闭」三个按钮、底部「首次安装 App」说明与「首次下载 App（多源测速）」按钮；只保留 保存并重启 / 一键配置 Tailscale / 复制令牌，窗口高度收紧到 474。\n鱼获记录：表格从「按小时汇总」改为「逐条显示」，列是 上鱼时间 / 鱼种·重量 / 达标 / 经验，星鱼与蓝冠在达标列用颜色区分；仍是固定 16 行只改文字不重建控件，底部保留合计与星蓝统计。\n历史：5.5.2 自动登录/雷达/设置/鱼获四页精简；5.5.1 总览精简；5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
 }
