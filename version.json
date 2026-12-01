@@ -1,11 +1,11 @@
 {
-  "version": "5.5.3",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe",
+  "version": "5.5.4",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.4/RF4-Assistant-5.5.4.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.3/RF4-Assistant-5.5.3.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.4/RF4-Assistant-5.5.4.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.4/RF4-Assistant-5.5.4.exe"
   ],
-  "sha256": "878d17c72c0b2c243f2f7313c7c8a5e715211d8bab8c7278ec8ac9bf338def8e",
-  "size": 42109853,
-  "notes": "5.5.3：手机远程面板精简 + 鱼获记录改为逐条显示。\n手机远程：移除端口右侧说明、「打开手机页面」、「打开手机下载页」「复制下载地址」「关闭」三个按钮、底部「首次安装 App」说明与「首次下载 App（多源测速）」按钮；只保留 保存并重启 / 一键配置 Tailscale / 复制令牌，窗口高度收紧到 474。\n鱼获记录：表格从「按小时汇总」改为「逐条显示」，列是 上鱼时间 / 鱼种·重量 / 达标 / 经验，星鱼与蓝冠在达标列用颜色区分；仍是固定 16 行只改文字不重建控件，底部保留合计与星蓝统计。\n历史：5.5.2 自动登录/雷达/设置/鱼获四页精简；5.5.1 总览精简；5.5.0 移除鱼种库/装备库/自动钓鱼 + 鱼获改日志直写。"
+  "sha256": "ddf09fdfdb7219e846b43aee753cb1491db11da63056eb03094a28b6fee57f19",
+  "size": 42111216,
+  "notes": "5.5.4：登录提速 —— 检测到游戏停在登录界面后立即开始登录，不再空等。\n① 关键修复：内存已判定在登录页、画面却因窗口被挡/整图掉分判成 in_game 时，原来会跳过填表、继续空投点击，现场白等 45 秒才在下一轮填账号密码；现在画面分数 >=0.5 或遮挡 >=0.5 就按内存执行（低于阈值仍不动作，防乱点）。\n② 投递点击后 1 次（原 2 次）就转填表兜底，复查间隔 4 秒 -> 2.5 秒。\n③ 画面兜底判定关掉 OCR、节流 3 秒 -> 1.2 秒；主循环触发 3 秒 -> 1.2 秒。\n④ 修死循环：点击后复查原来不带窗口，兜底拿不到画面就误判「已离开登录页」→误报登录成功 → 下一轮又判登录页 → 反复点击；现在复查共用同一窗口，并在登录成功后收掉武装 + 冷却 20 秒。\n实测该路径从「点完登录按钮到真正填账号密码」约 68 秒压到 15 秒内。\n历史：5.5.3 手机面板精简 + 鱼获逐条显示；5.5.2 四页精简；5.5.1 总览精简。"
 }
