@@ -1,11 +1,11 @@
 {
-  "version": "5.4.2",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.2/RF4-Assistant-5.4.2.exe",
+  "version": "5.4.3",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.2/RF4-Assistant-5.4.2.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.2/RF4-Assistant-5.4.2.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.4.3/RF4-Assistant-5.4.3.exe"
   ],
-  "sha256": "fa858dcc35905deb4f6d154eb6533117d519ee2e4c61bd10c30159f29d95680d",
-  "size": 42763096,
-  "notes": "5.4.2：修复游戏启动时弹「Fatal Error / File corrupted」导致不输入账号密码、不登录游戏。\n该弹窗是游戏/加壳程序启动时的原生错误对话框（英文正文 + 中文「确定」），旧的 OCR 弹窗检测只认中文关键词（连接失败/重试…），认不出英文正文，于是既不点「确定」也不填账号密码，登录页一直被盖住。\n本版改为按窗口标题直接识别这类对话框，找到「确定」按钮发 BM_CLICK（失败用 WM_CLOSE），零 OCR、不受遮挡影响，关掉后自动继续填账号密码登录。\n历史：5.4.1 鱼护时间修复 + 手机操作接口；2.4 已修手机端底部导航 6 项闪退。"
+  "sha256": "bcc0c7ddb625ab8574fb1bb84336b502910d46ba73b9fde1b2f7b0d092fb9984",
+  "size": 42763066,
+  "notes": "5.4.3：修复游戏被其他窗口完全遮挡时停在登录页、助手不自动点登录的问题。\n根因：内存场景判定 scene_mem 偶发扫不到 LoginSceneController → 判为 unknown，_on_login_screen 返回 None，导致主循环与 check_vision 都不触发 post_click，尽管画面明明是登录页（账号密码已填、无弹窗）、PostMessage 点击本不受遮挡影响。\n本版在内存判定给不出结论时，用抗遮挡的 PrintWindow 画面判定兜底确认登录页（实测 cover=1.0 仍能抓到），确认后照常投递登录点击；带 3 秒节流与配置开关，稳态不额外耗 CPU。内存给出 login/in_game 硬结论时仍以内存为准，零回归。\n历史：5.4.2 修游戏 Fatal Error 弹窗卡登录；5.4.1 鱼护时间修复 + 手机操作接口；2.4 修手机端底部导航 6 项闪退。"
 }
