@@ -1,11 +1,11 @@
 {
-  "version": "5.2.7",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.7/RF4-Assistant-5.2.7.exe",
+  "version": "5.3.0",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe",
   "mirrors": [
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.7/RF4-Assistant-5.2.7.exe",
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.2.7/RF4-Assistant-5.2.7.exe"
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe",
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.3.0/RF4-Assistant-5.3.0.exe"
   ],
-  "sha256": "37DFD315A89102AB080ABC72714EA61324232818F0F68E20266DDD3C0D0B5867",
-  "size": 42716315,
-  "notes": "5.2.7：移动端补齐「小时记录 + 当天卖鱼银币」。手机网页鱼获页小时表由 3 列扩成 「小时/上鱼/经验/银币」4 列并新增总上鱼汇总（此前 API 的 hours[].count 一直有却没渲染）；卖鱼卡改为当天有卖鱼数据就显示，明确「今日卖了多少银币」+ 今日卖出条数，不再因最近一笔回执过期而整卡隐藏；首页新增「今日渔获」卡（今日上鱼/经验/卖鱼银币 + 小时概览，每 15 秒轻量拉取）。含 5.2.3~5.2.6 全部修复（定时停机与自动登录、两条登录路线、点登录游戏无反应、下载加速）。"
+  "sha256": "33A4D85ED0020AD468E1D6FF2144B62AC149A401FB11AA229B235187446FBB18",
+  "size": 42721023,
+  "notes": "5.3.0：修复登录链与卖鱼记账。①翁子（2.85V 免卡密）冷启动实测可达 90 秒，新增 90 秒启动保护窗口，期间只显示进度、绝不 taskkill；总超时 240→480 秒；子进程在但窗口未画出最多延长两次等待，解决「点登录游戏打不开游戏」。②弹 Steam 时只等翁子新拉起的 Steam 关闭后打开 RF4 安全启动器；不弹 Steam 时游戏进程+窗口在就直接进入登录监控，不再重复启动第二份 exe；错误窗口会被 OCR 识别「确定」自动关掉。含 5.2.8（IPv6 双栈/域名直连）与 5.2.9 修复。③卖鱼银币待确认有效期 120→900 秒，超时不再静默丢弃而是落一条未确认回执，重启助手后仍能读回，修复「卖鱼记录第二次打开就没了」。"
 }
