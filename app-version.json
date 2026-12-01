@@ -1,12 +1,12 @@
 {
-  "version": "2.1",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.1.apk",
+  "version": "2.2",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.2.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.1.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.1.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.1.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.2.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.2.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.2.apk"
   ],
-  "sha256": "dc4f4ad0a0e541bca740ba1af5f1d2b52d14d12aba5ce8203668492eb743ac1f",
-  "size": 6550138,
-  "notes": "App v2.1：「记录」页新增「今日卖鱼」独立卡（当天卖出多少银币 + 今日卖出条数 + 最近一笔），并在近 8 小时柱状图下新增「小时明细」表，每小时同时给出 上鱼数 / 经验 / 银币（倒序最多 12 段）。含 v2.0 的后台通知保活修复。"
+  "sha256": "df605ff89d708f42d7ade6cd1d614e2cc7ffada74c39dd746160f1083d0891e7",
+  "size": 6555522,
+  "notes": "App v2.2：修复「切换一次页面就重新连接一次」。连接改由应用级单例 BridgeStore 统一持有，页面用 add+show/hide 常驻、切换只换显示不重建、不再各自发请求；心跳按接口频率分级（实时 1.2s / 其余 4~8s），单次失败保持在线不闪状态，连续 3 次才提示重连、8 次才离线；OkHttp 连接池跨页面复用 TCP。含 v2.1 的今日卖鱼银币 / 小时明细等统计。"
 }
