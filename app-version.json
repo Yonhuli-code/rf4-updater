@@ -1,12 +1,12 @@
 {
-  "version": "2.3",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.3.apk",
+  "version": "2.4",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.4.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.3.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.3.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.3.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.4.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.4.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.4.apk"
   ],
-  "sha256": "8967fc1c0041df4f931bf5950af1f589325178f0ed92d4803b5414b9743672aa",
-  "size": 6564928,
-  "notes": "2.3：新增「操作」页 —— 登录游戏 / 退出游戏 / 定时任务 / 安全启动器选择 / 数据维护全部集中在此；设置页只保留 App 相关（连接、提醒、更新、关于）。修复鱼护记录显示未来时间（配合 PC 5.4.1）。"
+  "sha256": "0d0df6082fcf78dcce46cee00e6852d817e22e50fed033325f58eb383f5448bb",
+  "size": 6565988,
+  "notes": "2.4：修复 2.3 启动即闪退。Material 底部导航栏硬上限 5 项，2.3 放了 6 个底部 tab（新增「操作」页），启动时加载第 6 项直接抛异常。本版改为自定义 6 格导航，六个页面（总览/雷达/鱼护/记录/操作/设置）全部保留。已装 2.3 打不开的，请用浏览器打开下载页直接安装本包（App 内更新用不了）。"
 }
