@@ -1,11 +1,11 @@
 {
-  "version": "5.5.5",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.5/RF4-Assistant-5.5.5.exe",
+  "version": "5.5.6",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.6/RF4-Assistant-5.5.6.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.5/RF4-Assistant-5.5.5.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.5/RF4-Assistant-5.5.5.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.6/RF4-Assistant-5.5.6.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.5.6/RF4-Assistant-5.5.6.exe"
   ],
-  "sha256": "62abb6c2e66a75042851f4ab718b0b8dff5522af19ec28fbe3e5f3d0fbe293e4",
-  "size": 42112142,
-  "notes": "5.5.5：修复「游戏登录窗口被遮挡就不会自动登录」，检测到登录界面立即拉到前台填写。\n根因：登录按钮走的是后台窗口消息投递，而 Unity 的登录页忽略后台鼠标消息；键盘输入又只在游戏窗口是前台时才收得到 —— 窗口被别的程序挡住/最小化时，助手一直在投递点击、一次都不生效，表现出来就是「检测到了但登不进去」。\n现在：① 检测到登录界面第一件事是用 AttachThreadInput + SetForegroundWindow 把游戏拉回前台（含最小化还原、Win11 前台锁 Alt 解锁），确认真的成为前台窗口；② 前台确认后直接填账号密码 + 回车，不再等后台投递点击；③ 键盘填写前强制校验前台，抢不回来就放弃本次输入（绝不把账号密码敲进别的程序）；④ 抢前台节流 4 秒，不会每轮都把用户刚切走的窗口反复抢回来；⑤ 可用 login.foreground_login=false 关回旧行为。\n历史：5.5.4 登录提速（修判定打架白等 45 秒）；5.5.3 手机面板 + 鱼获逐条；5.5.2 四页精简；5.5.1 总览精简。"
+  "sha256": "8c5cb2d0f1c092cfa2589c81fcb63c2c6a28ec440721f85c30676ba2c51f18e9",
+  "size": 42113738,
+  "notes": "5.5.6：修复「在线时间不准」和「游戏窗口被遮挡时识别不出登录界面」。\n\n在线时长\n- 修复助手重启后在线时长归零：今天重启 5 次，导致实际 7 小时只显示 3 小时。现在累计时长落盘到 data/online-time.json，重启后接着算；关机/关闭助手期间不算在线。\n- 修复登录页、最小化、遮挡造成的判定抖动丢时间：30 秒内的短抖动整段补回，真掉线几十分钟不补，离线超过 1 小时仍按原规则清零。\n\n遮挡识别\n- 修复窗口被完全遮挡时 PrintWindow 抓到失真帧、page 分数掉到 0.21~0.44 被误判成「已在游戏中」的死结（遮挡 → 识别失败 → 不抢前台 → 继续遮挡）。\n- 现在遮挡优先判为未知；已武装登录时先抢前台让画面清晰，再重抓识别，登录检测不再被遮挡破坏。\n"
 }
