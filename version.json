@@ -1,11 +1,11 @@
 {
-  "version": "5.7.8",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe",
+  "version": "5.7.9",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe"
   ],
-  "sha256": "dfd8250f0f8924f9147a2c0473e33f5881fc4f935c83a6392f82efaffe3470aa",
-  "size": 86186097,
-  "notes": "5.7.8：修复手机端读不到 PC 小时记录（需 PC 与手机端同时升级）。\n\n- PC Qt 后端补齐手机桥依赖的 _history_hour_rows 兼容方法，手机小时曲线与 PC 鱼获页共用同一套统计算法；此前异常被桥层吞掉，手机端一直收到空数组。\n- 手机端 2.6：状态栏通知改为可自定义条件弹窗（咬口 / 上鱼 / 星鱼与蓝冠 / 异常掉线），边沿检测 + 8 秒冷却防重复，常驻状态通知保持静默。\n\n沿承 5.7.x：PySide6 五页界面、雷达/鱼获卡片自适应、登录卡死根治、运行时自提权（旧更新器可正常拉起）。"
+  "sha256": "2496689bdc52b1cd9764082490df147fea0403c1d26064132998219baa50337a",
+  "size": 86188805,
+  "notes": "5.7.9：标题栏文案清理 + 检查更新按钮修复。\n\n- 标题栏仅显示「RF4助手」，去掉版本号与 PySide6 字样。\n- 设置页「自动入户」卡片去掉两行冗余说明文案。\n- 修复「检查更新」按钮无反应：补齐完整状态机——检查中提示、发现新版本高亮「立即更新」、二次点击下载并显示进度、完成后启动更新器并退出；加入防重复点击与失败重试。\n- 修复打包陈旧 .pyc 缓存导致新代码未进包的问题。"
 }
