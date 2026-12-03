@@ -1,12 +1,12 @@
 {
-  "version": "2.5",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.5.apk",
+  "version": "2.6",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.6.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.5.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.5.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.5.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.6.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.6.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.6.apk"
   ],
-  "sha256": "3655a34ee00166ad53d5e3c2c331122ca9ba822095e490b28a89bc5162ad164e",
-  "size": 6564708,
-  "notes": "2.5：鱼获记录改为日志直写，手机端不再渲染逐条列表。\n① 鱼获页只显示总条数 / 总重 / 经验 / 星鱼 / 蓝冠 / 今日卖鱼 + 小时曲线，去掉「鱼种 TOP」和「最近上鱼」列表 —— 这两块要遍历所有行、重建大量 View。\n② 鱼获接口只拉 limit=1 的汇总（实测 128KB → 4KB），刷新间隔 4s → 8s。\n③ 切页仍走常驻 Fragment + show/hide，不重连、不重建。\n历史：2.4 修 6 项底部导航闪退（Material 上限 5 项）。"
+  "sha256": "88aa969b72547aab07e65ad35026281dbadd944d6b80e24023aeb1ef66a57aef",
+  "size": 6568448,
+  "notes": "2.6：修复手机端拿不到 PC 端小时记录（需配合 PC 5.7.8）；状态栏通知改为自定义条件弹窗。\n① 小时记录：PC 后端补 _history_hour_rows 兼容方法，手机与 PC 走同一套小时统计算法。\n② 设置页可逐项勾选咬口 / 上鱼 / 星鱼与蓝冠 / 异常掉线四类弹窗提醒；边沿检测 + 8 秒冷却防重复；常驻状态通知改为静默。\n历史：2.5 鱼获记录日志直写、接口降载。"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "5.7.7",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.7/RF4-Assistant-5.7.7.exe",
+  "version": "5.7.8",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.7/RF4-Assistant-5.7.7.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.7/RF4-Assistant-5.7.7.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.8/RF4-Assistant-5.7.8.exe"
   ],
-  "sha256": "fd56083d0442e82ae7429e76df2b2bbaeb6590544bb8645645b4c2fb375cb29e",
-  "size": 86185552,
-  "notes": "5.7.7：修复旧版更新器更新后无法自动启动（WinError 740）。\n\n更新器兼容\n- 主程序提权从 exe manifest（requireAdministrator）改为运行时自提权：exe 以 asInvoker 启动，旧更新器用 Popen 拉起时不再触发 740；程序启动后检测非管理员再用 ShellExecuteW(runas) 弹一次 UAC。\n- 更新完无需手动双击，旧更新器也能正常拉起新版。\n\n沿承 5.7.x（PySide6 界面 + 鱼获/雷达还原 + 鱼护卡片自适应 + 登录卡死根治）\n- Qt 原生五页界面；雷达悬浮卡与鱼获记录按旧版还原；上鱼/上星音效分离。\n- 鱼护统计条与卡片贴底自适应；鱼卡内容右移。\n- 根治登录界面长时间无响应不重跑的历史遗留问题：确认卡在登录页 120 秒后依次关闭翁子→游戏→安全启动器→Steam 重跑启动链。\n\n手机端 2.5 一并打包（鱼获记录日志直写、接口降载）。"
+  "sha256": "dfd8250f0f8924f9147a2c0473e33f5881fc4f935c83a6392f82efaffe3470aa",
+  "size": 86186097,
+  "notes": "5.7.8：修复手机端读不到 PC 小时记录（需 PC 与手机端同时升级）。\n\n- PC Qt 后端补齐手机桥依赖的 _history_hour_rows 兼容方法，手机小时曲线与 PC 鱼获页共用同一套统计算法；此前异常被桥层吞掉，手机端一直收到空数组。\n- 手机端 2.6：状态栏通知改为可自定义条件弹窗（咬口 / 上鱼 / 星鱼与蓝冠 / 异常掉线），边沿检测 + 8 秒冷却防重复，常驻状态通知保持静默。\n\n沿承 5.7.x：PySide6 五页界面、雷达/鱼获卡片自适应、登录卡死根治、运行时自提权（旧更新器可正常拉起）。"
 }
