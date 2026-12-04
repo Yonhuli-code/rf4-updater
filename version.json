@@ -1,11 +1,11 @@
 {
-  "version": "5.7.9",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe",
+  "version": "5.8.3",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.7.9/RF4-Assistant-5.7.9.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe"
   ],
-  "sha256": "2496689bdc52b1cd9764082490df147fea0403c1d26064132998219baa50337a",
-  "size": 86188805,
-  "notes": "5.7.9：标题栏文案清理 + 检查更新按钮修复。\n\n- 标题栏仅显示「RF4助手」，去掉版本号与 PySide6 字样。\n- 设置页「自动入户」卡片去掉两行冗余说明文案。\n- 修复「检查更新」按钮无反应：补齐完整状态机——检查中提示、发现新版本高亮「立即更新」、二次点击下载并显示进度、完成后启动更新器并退出；加入防重复点击与失败重试。\n- 修复打包陈旧 .pyc 缓存导致新代码未进包的问题。"
+  "sha256": "67d7074609f55f74c459aab29b5c2fcf51c62a30a2bd599457b6859e5f738e72",
+  "size": 86196103,
+  "notes": "5.8.0~5.8.3：界面排版、登录识别、记录补记与自动入户闭环。\n\n- 5.8.3 自动入户闭环：以「鱼从待入户列表消失」为真进护判据；OCR 定位并点击「确认/确定」弹窗，无确认框时补点入户；最多 6 轮，解决多段确认卡住问题。\n- 5.8.2 登录记录补记：进入在线时统一写入一条记录（5 分钟去重）；列表显示由 4 条扩充至 10 条。\n- 5.8.1 静默投票识别登录页：无鱼护 + 无游戏服 TCP + 进程在 + 场景非 in_game 连续 10 秒时，只解锁自动武装；不抢前台、不绕过画面硬门控。\n- 5.8.0 界面排版：四页卡片等比缩小至 0.88 并水平居中；页面级不再上下滚动，鱼获记录表格保留内部滚动。"
 }
