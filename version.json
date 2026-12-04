@@ -1,11 +1,11 @@
 {
-  "version": "5.8.3",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe",
+  "version": "5.8.4",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.3/RF4-Assistant-5.8.3.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe"
   ],
-  "sha256": "67d7074609f55f74c459aab29b5c2fcf51c62a30a2bd599457b6859e5f738e72",
-  "size": 86196103,
-  "notes": "5.8.0~5.8.3：界面排版、登录识别、记录补记与自动入户闭环。\n\n- 5.8.3 自动入户闭环：以「鱼从待入户列表消失」为真进护判据；OCR 定位并点击「确认/确定」弹窗，无确认框时补点入户；最多 6 轮，解决多段确认卡住问题。\n- 5.8.2 登录记录补记：进入在线时统一写入一条记录（5 分钟去重）；列表显示由 4 条扩充至 10 条。\n- 5.8.1 静默投票识别登录页：无鱼护 + 无游戏服 TCP + 进程在 + 场景非 in_game 连续 10 秒时，只解锁自动武装；不抢前台、不绕过画面硬门控。\n- 5.8.0 界面排版：四页卡片等比缩小至 0.88 并水平居中；页面级不再上下滚动，鱼获记录表格保留内部滚动。"
+  "sha256": "deebd4e810c4cc5e4d5535c2417e9b59e41d26449e81f7f84e494a6a7ff4f0a9",
+  "size": 86198365,
+  "notes": "5.8.4：自动入户确认框识别新增「是」。\n\n- 支持「是 / 是(Y) / 是（Y） / 是(&Y) / Yes / Y」等按钮文案。\n- 单字「是」走整行按钮白名单，不误点「是否继续」「这事…」一类短提示。\n- 长句仍按原有长度限制排除，确认框选取最靠画面中心的按钮。"
 }

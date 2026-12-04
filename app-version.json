@@ -1,12 +1,12 @@
 {
-  "version": "2.6",
-  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.6.apk",
+  "version": "2.7",
+  "url": "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.7.apk",
   "mirrors": [
-    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.6.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.6.apk",
-    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.6.apk"
+    "https://yonhuli-code.github.io/rf4-updater/rf4-assistant-2.7.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.7.apk",
+    "https://raw.githubusercontent.com/Yonhuli-code/rf4-updater/main/rf4-assistant-2.7.apk"
   ],
-  "sha256": "88aa969b72547aab07e65ad35026281dbadd944d6b80e24023aeb1ef66a57aef",
-  "size": 6568448,
-  "notes": "2.6：修复手机端拿不到 PC 端小时记录（需配合 PC 5.7.8）；状态栏通知改为自定义条件弹窗。\n① 小时记录：PC 后端补 _history_hour_rows 兼容方法，手机与 PC 走同一套小时统计算法。\n② 设置页可逐项勾选咬口 / 上鱼 / 星鱼与蓝冠 / 异常掉线四类弹窗提醒；边沿检测 + 8 秒冷却防重复；常驻状态通知改为静默。\n历史：2.5 鱼获记录日志直写、接口降载。"
+  "sha256": "774aaea69f88fe76303c677831827d1d1ded81d66256e5afd7a5246b1cc8404a",
+  "size": 6570192,
+  "notes": "2.7：修复条件弹窗不触发。\n\n- 根因：手机桥把 stage=landed 映射为 state_key=idle，旧判定不认；咬口漏判实际值 wait；且旧逻辑要求鱼名变化，溜鱼阶段已记名导致入护漏弹。\n- 改为读原始 stage 并兼容「已上岸」等文案；上鱼按进入 landed 的边沿触发，鱼名用上一轮溜鱼记录回退。\n- 设置页新增「测试弹窗」按钮与状态提示（总开关/权限/电脑地址/启用条件数）；通知权限授予后自动启动服务。"
 }
