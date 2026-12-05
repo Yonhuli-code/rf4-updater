@@ -1,11 +1,11 @@
 {
-  "version": "5.9.17",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.17/RF4-Assistant-5.9.17.exe",
+  "version": "5.9.18",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.17/RF4-Assistant-5.9.17.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.17/RF4-Assistant-5.9.17.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe"
   ],
-  "sha256": "d9e2375620d03edb070490cb134671a764b64f6e43bf45c375b56cd736dac9d6",
-  "size": 66959866,
-  "notes": "5.9.17：登录恢复体系升级（借鉴国钓增强面板的恢复设计，只抄体系不抄注入）。\n\n• 预算制熔断：自动重登不再按“1 小时 5 次”一刀切——健康在线超过 10 分钟\n  （真的在钓鱼）的会话结束后重登预算自动清零；只有没真正进过游戏的\n  失败重试才累计，累计 5 次才熔断等人。游戏明明正常时不再白白消耗重登次数。\n• 阶梯恢复：登录界面卡死不再一上来就全杀——第 1 级软重试（不关进程重跑\n  登录链）→ 第 2 级只关游戏（翁子看门狗几秒内拉回）→ 第 3 级才关翁子+游戏\n  全清重跑。减少不必要的强杀和等待。\n• 会话标识：游戏会话用“PID:启动时间”识别，PID 被系统复用也能准确识别\n  真实重启；登录历史里每条记录都带上会话标识，掉线归因更准。\n• 输入前聚焦：键盘填账号/密码前的抢前台+点框聚焦+输入后复核链路此前已\n  完整实现（点框→验前台→覆盖输入→复核→失败不提交回车），本轮核对无缺口。\n• 验证：恢复逻辑单测 42/42、阶梯回归 15/15、keepnet/在线计时/遮挡登录\n  回归全过。保留 5.9.16 全部改动。"
+  "sha256": "08d21693f1b6e41d2623026284f6d5f22073d6e1710e356e8a3890abbb844bd2",
+  "size": 66962147,
+  "notes": "5.9.18：登录页识别新增 OCR 兜底——画面正中间认出「登录」字样就直接启动登录流程。\n\n• 背景：原来的登录页判定靠整页指纹+按钮模板做像素级比对，游戏分辨率、\n  界面皮肤或抓帧失真一旦变化，模板就可能失灵——明明停在登录框，\n  助手却认不出来、干等着不登录。\n• 新增判据：截取画面中部竖条（避开聊天/玩家列表），灰度后按多阈值\n  二值化再放大交给系统 OCR。实测白字「登录」在深色水波纹理背景上，\n  普通灰度/增强对比度都读不出来，二值化才能干净分离（标题+按钮两处\n  「登录」都能认出，单次 0.13~0.30 秒）。\n• 触发规则：只在「模板两样都没把握 + 无弹窗 + 没有 TCP 会话 + 画面\n  未被遮挡」时才跑这段 OCR（已进游戏必有会话，绝不为此烧 CPU），\n  结果带 2.5 秒节流；OCR 认出「登录」即判登录页，照常走填表+点击。\n• 保险丝不变：错误弹窗仍优先处理；TCP 已连服（在游戏里）时不放行；\n  窗口被遮挡时先抢前台重判，不拿失真帧做数。可在 config 里\n  login.ocr_center_login=false 关闭。\n• 验证：单测 25/25（分类兼容/弹窗词/长行串图/开关/引擎不可用/集成）、\n  真实 WinRT 引擎端到端命中、遮挡回归 14/14、exe 冒烟通过。\n  保留 5.9.17 全部改动（登录恢复体系、预算熔断、阶梯恢复等）。"
 }
