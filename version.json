@@ -1,11 +1,11 @@
 {
-  "version": "5.9.06",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe",
+  "version": "5.9.07",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.07/RF4-Assistant-5.9.07.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.07/RF4-Assistant-5.9.07.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.07/RF4-Assistant-5.9.07.exe"
   ],
-  "sha256": "22047c380ba4263a882d0b5b53e00f11f8f1ac17a907c7c78d6ef779eb3e1d73",
-  "size": 85903713,
-  "notes": "5.9.06：新增「地图标点」页签，以管理机构为基准按方向+距离自动落点。\n\n- 水域选地图、填管理机构游戏坐标 X:Y、选方向/距离，自动算出落点 X:Y（复制按钮可直接复制）。\n- 地图预览用真实水域 PNG 素材 + 自绘格线精确对齐图片格子；半透明青格线不遮地形。找不到 PNG 时降级为纯自绘网格，不影响落点计算。\n- 坐标原点固定在左下角 0:0（A 列左边），X 向右 / Y 向上（北=+Y）；坐标框可自由输入 0~9999，每张地图记住手填基准点，切回来自动还原。\n- 标记文字加深色底衬，压在地图底纹上仍清晰可读。\n\n注：这是 5.9.0~5.9.06 地图标点功能的首个公开发布版本（线上此前为 5.8.4）。"
+  "sha256": "76a0333ceee9b326c52b6919c1509b90a17d96a01b0ad6fed3f5396449771a9f",
+  "size": 110149716,
+  "notes": "5.9.07：修复地图底图分发——18 张水域 PNG 已内嵌进 exe，所有人更新后都能看到真实地图底图。\n\n- 上一版 5.9.06 的 PNG 是外置素材，仅本机有，其他人更新后只能看到降级网格。本版把 18 张 PNG 压到 1000×1000 内嵌（+23 MB），自绘格线仍精确对齐图片格子。\n- 若 exe 同目录 rf4maps_hd/ 放有自绘 PNG，会优先使用（可自行替换为高清版覆盖）。\n\n地图标点功能（5.9.06 已有）：选水域、填管理机构 X:Y、选方向/距离，自动算落点 X:Y；原点左下角 0:0（A 左边），X 右 / Y 上；坐标框可自由输入，每图记住手填基准点。"
 }
