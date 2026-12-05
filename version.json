@@ -1,11 +1,11 @@
 {
-  "version": "5.8.4",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe",
+  "version": "5.9.06",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.8.4/RF4-Assistant-5.8.4.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.06/RF4-Assistant-5.9.06.exe"
   ],
-  "sha256": "deebd4e810c4cc5e4d5535c2417e9b59e41d26449e81f7f84e494a6a7ff4f0a9",
-  "size": 86198365,
-  "notes": "5.8.4：自动入户确认框识别新增「是」。\n\n- 支持「是 / 是(Y) / 是（Y） / 是(&Y) / Yes / Y」等按钮文案。\n- 单字「是」走整行按钮白名单，不误点「是否继续」「这事…」一类短提示。\n- 长句仍按原有长度限制排除，确认框选取最靠画面中心的按钮。"
+  "sha256": "22047c380ba4263a882d0b5b53e00f11f8f1ac17a907c7c78d6ef779eb3e1d73",
+  "size": 85903713,
+  "notes": "5.9.06：新增「地图标点」页签，以管理机构为基准按方向+距离自动落点。\n\n- 水域选地图、填管理机构游戏坐标 X:Y、选方向/距离，自动算出落点 X:Y（复制按钮可直接复制）。\n- 地图预览用真实水域 PNG 素材 + 自绘格线精确对齐图片格子；半透明青格线不遮地形。找不到 PNG 时降级为纯自绘网格，不影响落点计算。\n- 坐标原点固定在左下角 0:0（A 列左边），X 向右 / Y 向上（北=+Y）；坐标框可自由输入 0~9999，每张地图记住手填基准点，切回来自动还原。\n- 标记文字加深色底衬，压在地图底纹上仍清晰可读。\n\n注：这是 5.9.0~5.9.06 地图标点功能的首个公开发布版本（线上此前为 5.8.4）。"
 }
