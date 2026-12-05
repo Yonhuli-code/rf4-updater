@@ -1,11 +1,11 @@
 {
-  "version": "5.9.14",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe",
+  "version": "5.9.15",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe"
   ],
-  "sha256": "150a84860e5fdfba3ce9e83a68c91e5bd09e24f87ba9a7db0f947e4f119523c1",
-  "size": 66950363,
-  "notes": "5.9.14：修复「最近岸边点位」在岛屿区域完全失效的问题。\n\n• 旧奥斯特罗格湖中央大岛、西北小岛等被水域包围的岛屿此前被\n  误判为水域，落在岛上的点会显示「落点在水里」、最近岸跳到几百\n  米外的外岸（偏移岸边很远）。现已修复：岛屿一律按陆地处理，\n  岸边计算回落到岛屿自身岸线。涉及 6+ 张有岛屿的地图。\n• 全部 18 张水域掩膜按官服原图重新生成，岛屿区域底图应用与其它\n  陆地一致的降噪处理，视觉更统一。\n• 保留 5.9.13 的全部改动（布局贴齐、鱼获页铺满、表格排序等）。"
+  "sha256": "ce5b24dcc08a69f69080a832a5f9c38d591ccae3ae1887556d81576ea0c8d7a0",
+  "size": 66950359,
+  "notes": "5.9.15：修复软件卡顿、雷达延迟大的问题。\n\n• 根因：鱼获账本每 0.5 秒在界面线程全量重算一次（4000+ 条记录\n  复制 + 三遍小时统计，实测 73ms/拍），再加每 5 秒一次 165ms 的\n  全量落盘，主线程 22% 被占用，界面卡、雷达跟着延迟。\n• 修复：快照/小时统计/记录页/索引按版本缓存，无变化零重算；\n  落盘移到后台线程；时间解析缓存扩容消除抖动。\n• 实测：稳态每拍 110ms+尖峰 → 1.8ms，主线程占用 <1%。\n• 保留 5.9.14 的全部改动（岛屿岸边计算、布局、排序等）。"
 }
