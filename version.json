@@ -1,11 +1,11 @@
 {
-  "version": "5.9.08",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.08/RF4-Assistant-5.9.08.exe",
+  "version": "5.9.09",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.09/RF4-Assistant-5.9.09.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.08/RF4-Assistant-5.9.08.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.08/RF4-Assistant-5.9.08.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.09/RF4-Assistant-5.9.09.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.09/RF4-Assistant-5.9.09.exe"
   ],
-  "sha256": "cf9d9dde760dd74f893082987e74d2722550174872c3d9b0661a9d0ee2491db1",
-  "size": 99455668,
-  "notes": "5.9.08：地图标点三处修正 —— 拉多加湖群岛格线对齐、水域提取修复、底图干净化重绘。\n\n• 拉多加湖群岛（599501）的格线参数此前手工填错，格线整体偏移约 10px，标点落位会偏。本版按官方图顶部标尺条实测校正为 38/92/38/92，格线与官方自带格线逐像素重合。\n• 修复 599501 水域只识别出 15% 的问题（整片水域被误当空洞填掉），现为 80.5%。\n• 18 张底图改为「官方数据干净化重绘」：官方的等高线、中文地名、水深数字、土壤图例全部保留，只把草地区域那层密集网点印刷纹理压平，陆地观感更清爽；素材 23MB → 13MB。\n• 若 exe 同目录 rf4maps_drawn/ 或 rf4maps_hd/ 放有 PNG，会优先使用外置版。\n\n地图标点功能（5.9.06 已有）：选水域、填管理机构 X:Y、选方向/距离，自动算落点 X:Y；原点左下角 0:0（A 左边），X 右 / Y 上；坐标框可自由输入，每图记住手填基准点。"
+  "sha256": "f43fc1bdc831ccd4bfc255c90aa85597adc99a7ada1b334d8cd938206f8ece15",
+  "size": 92490339,
+  "notes": "5.9.09：地图底图换用官服原图，水域与官服逐像素对齐，素材体积减半。\n\n• 底图素材改用官服原图。此前用的是第三方地图站的图，带着绿潮汐文字、红色标记点和蓝色遮罩，会影响水域判定。现在直接取自游戏安装包内的官服原图（2048×2048 纯净版），等线、地名、水深数字、官方图例全部保留。\n• 修复一处底图贴图偏移。旧流程采用的水域层是按外接矩形裁剪存储的，直接贴回全图会错位，现已按实际位置对齐。修复后水域与官服原图的色差从 26 降到 1.8（255），水深数字与分层湖色完好保留。\n• 铜湖（622328）水域从 6.22% 修正为 24%。旧底图用的是第三方站的深色土壤底质图，与官服的青绿色浅水湖图本身就不一致。\n• 素材体积从 13MB 降到 6.3MB（exe 从 95MB 降到 88MB），采用 256 色调色板，平均色差仅 0.6，视觉无损。\n• 格线参数无需重新标定；官服原图上勾罗线与官方黑格线逐像素重合（最大偏差 3px）。\n\n地图标点功能（5.9.06 已有）：选水域、填管理机构 X:Y、选方向/距离，自动算落点 X:Y；原点左下角 0:0（A 左边），X 右 / Y 上；坐标框可自由输入，每图记住手填基准点。"
 }
