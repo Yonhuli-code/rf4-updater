@@ -1,11 +1,11 @@
 {
-  "version": "5.9.12",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe",
+  "version": "5.9.13",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe"
   ],
-  "sha256": "1eeac0dfd687204d0bdb665a14a2d9421d6c69ff22f7fd6f786c847eb04820df",
-  "size": 66798095,
-  "notes": "5.9.12：界面圆角统一（卡片内子模块）。\n\n• 鱼获页鱼获记录、小时节奏、鱼护明细与总览页小时节奏表格：边框统一 8px 圆角，表头透明化，滚动条改细圆角半透明风格，不再是直角棋盘格轨道。\n• 雷达页浮窗预览、地图页坐标网格预览：自绘填充裁进圆角外框，四角不再被直角色块盖住。\n• 保留 5.9.11 的全部改动（启动加速、布局修复、最近岸边点位等）。"
+  "sha256": "490a409f9f0282e4b3ba1eedc22564f5b821b19661a8be4909220f43edabf9ad",
+  "size": 66797774,
+  "notes": "5.9.13：布局贴齐 + 鱼获页重排 + 记录排序。\n\n• 修复窗口加宽后各页右侧留出一条空白的问题：左右两列改为按比例\n  瓜分内容区宽度，卡片右缘始终与内容区右缘对齐（与左侧对称）。\n• 鱼获页「鱼获记录」铺满整行，右侧小卡（本次概览/小时节奏/鱼护）\n  已移除——相关数据在「小时」「鱼护」子页仍有专属展示。\n• 鱼获记录支持点击表头按 上鱼时间 / 重量 / 经验 排序，首点降序、\n  再点切换升序，重量与经验按数值正确排序。\n• 保留 5.9.12 的全部改动（卡片内子模块圆角统一等）。"
 }
