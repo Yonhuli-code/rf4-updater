@@ -1,11 +1,11 @@
 {
-  "version": "5.9.15",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe",
+  "version": "5.9.16",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.16/RF4-Assistant-5.9.16.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.15/RF4-Assistant-5.9.15.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.16/RF4-Assistant-5.9.16.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.16/RF4-Assistant-5.9.16.exe"
   ],
-  "sha256": "ce5b24dcc08a69f69080a832a5f9c38d591ccae3ae1887556d81576ea0c8d7a0",
-  "size": 66950359,
-  "notes": "5.9.15：修复软件卡顿、雷达延迟大的问题。\n\n• 根因：鱼获账本每 0.5 秒在界面线程全量重算一次（4000+ 条记录\n  复制 + 三遍小时统计，实测 73ms/拍），再加每 5 秒一次 165ms 的\n  全量落盘，主线程 22% 被占用，界面卡、雷达跟着延迟。\n• 修复：快照/小时统计/记录页/索引按版本缓存，无变化零重算；\n  落盘移到后台线程；时间解析缓存扩容消除抖动。\n• 实测：稳态每拍 110ms+尖峰 → 1.8ms，主线程占用 <1%。\n• 保留 5.9.14 的全部改动（岛屿岸边计算、布局、排序等）。"
+  "sha256": "90a0d45392f6b44ca506da1ecf8e2fdad5a9161cccb2aaaeebb37c5b58c811d1",
+  "size": 66952605,
+  "notes": "5.9.16：雷达延迟超过 10 秒的根因修复。\n\n• 现象：中鱼后雷达很久不刷新（10 秒以上），主程序 CPU 占用异常高。\n• 根因：银币读取器的合法区间写死为 1 万~200 万元，余额超过 200 万后\n  真实值被判为非法，银币扫描每 6 秒重来一次、单次约 7 秒——扫描间隔\n  小于扫描耗时，形成自持循环，把雷达线程整个堵死（实测 1.77 核 CPU）。\n• 修复：①银币区间放宽到 0~2 亿万元，配合等级合理性双重校验；\n  ②扫描失败后至少退避 30 秒，杜绝自持扫描；\n  ③UI 钱包/消息控件发现失败同样退避。\n• 效果：冷启动一次扫描后银币即读成功（实测 0.1ms/次），雷达恢复 0.5 秒\n  刷新节奏；附带修复了搏鱼期间账本看不到鱼的问题。\n• 保留 5.9.15 的全部改动（界面卡顿修复、布局、排序、岸边计算等）。"
 }
