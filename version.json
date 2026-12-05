@@ -1,11 +1,11 @@
 {
-  "version": "5.9.13",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe",
+  "version": "5.9.14",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.13/RF4-Assistant-5.9.13.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.14/RF4-Assistant-5.9.14.exe"
   ],
-  "sha256": "490a409f9f0282e4b3ba1eedc22564f5b821b19661a8be4909220f43edabf9ad",
-  "size": 66797774,
-  "notes": "5.9.13：布局贴齐 + 鱼获页重排 + 记录排序。\n\n• 修复窗口加宽后各页右侧留出一条空白的问题：左右两列改为按比例\n  瓜分内容区宽度，卡片右缘始终与内容区右缘对齐（与左侧对称）。\n• 鱼获页「鱼获记录」铺满整行，右侧小卡（本次概览/小时节奏/鱼护）\n  已移除——相关数据在「小时」「鱼护」子页仍有专属展示。\n• 鱼获记录支持点击表头按 上鱼时间 / 重量 / 经验 排序，首点降序、\n  再点切换升序，重量与经验按数值正确排序。\n• 保留 5.9.12 的全部改动（卡片内子模块圆角统一等）。"
+  "sha256": "150a84860e5fdfba3ce9e83a68c91e5bd09e24f87ba9a7db0f947e4f119523c1",
+  "size": 66950363,
+  "notes": "5.9.14：修复「最近岸边点位」在岛屿区域完全失效的问题。\n\n• 旧奥斯特罗格湖中央大岛、西北小岛等被水域包围的岛屿此前被\n  误判为水域，落在岛上的点会显示「落点在水里」、最近岸跳到几百\n  米外的外岸（偏移岸边很远）。现已修复：岛屿一律按陆地处理，\n  岸边计算回落到岛屿自身岸线。涉及 6+ 张有岛屿的地图。\n• 全部 18 张水域掩膜按官服原图重新生成，岛屿区域底图应用与其它\n  陆地一致的降噪处理，视觉更统一。\n• 保留 5.9.13 的全部改动（布局贴齐、鱼获页铺满、表格排序等）。"
 }
