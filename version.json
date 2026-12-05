@@ -1,11 +1,11 @@
 {
-  "version": "5.9.11",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.11/RF4-Assistant-5.9.11.exe",
+  "version": "5.9.12",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.11/RF4-Assistant-5.9.11.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.11/RF4-Assistant-5.9.11.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.12/RF4-Assistant-5.9.12.exe"
   ],
-  "sha256": "de1f57967346e72144c6c7aa67300d5779a66ced7c5066e7e9aea7b6779f8926",
-  "size": 66795160,
-  "notes": "5.9.11：启动加速 + 界面布局修复。\n\n• exe 体积 88.3MB → 63.7MB（-28%）：剪掉打包时误收的软件 OpenGL、Quick/QML/PDF、QtNetwork、AVIF 图形库、Qt 翻译文件等运行时用不到的模块，启动解压时间等比下降。\n• 窗口先显示再启动后台服务，打开即见主界面。\n• 修复地图标点页 X/Y、距离输入框穿出卡片右边框的问题。\n• 修复鱼获页记录表格经验列被裁切、左右留白过大、自动登录页空记录行显示空胶囊等布局问题，各页卡片加宽对齐。\n• 保留 5.9.10 的全部改动（最近岸边点位计算等）。"
+  "sha256": "1eeac0dfd687204d0bdb665a14a2d9421d6c69ff22f7fd6f786c847eb04820df",
+  "size": 66798095,
+  "notes": "5.9.12：界面圆角统一（卡片内子模块）。\n\n• 鱼获页鱼获记录、小时节奏、鱼护明细与总览页小时节奏表格：边框统一 8px 圆角，表头透明化，滚动条改细圆角半透明风格，不再是直角棋盘格轨道。\n• 雷达页浮窗预览、地图页坐标网格预览：自绘填充裁进圆角外框，四角不再被直角色块盖住。\n• 保留 5.9.11 的全部改动（启动加速、布局修复、最近岸边点位等）。"
 }
