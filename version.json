@@ -1,11 +1,11 @@
 {
-  "version": "5.9.18",
-  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe",
+  "version": "5.9.21",
+  "url": "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.21/RF4-Assistant-5.9.21.exe",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe",
-    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.18/RF4-Assistant-5.9.18.exe"
+    "https://gh-proxy.com/https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.21/RF4-Assistant-5.9.21.exe",
+    "https://github.com/Yonhuli-code/rf4-updater/releases/download/v5.9.21/RF4-Assistant-5.9.21.exe"
   ],
-  "sha256": "08d21693f1b6e41d2623026284f6d5f22073d6e1710e356e8a3890abbb844bd2",
-  "size": 66962147,
-  "notes": "5.9.18：登录页识别新增 OCR 兜底——画面正中间认出「登录」字样就直接启动登录流程。\n\n• 背景：原来的登录页判定靠整页指纹+按钮模板做像素级比对，游戏分辨率、\n  界面皮肤或抓帧失真一旦变化，模板就可能失灵——明明停在登录框，\n  助手却认不出来、干等着不登录。\n• 新增判据：截取画面中部竖条（避开聊天/玩家列表），灰度后按多阈值\n  二值化再放大交给系统 OCR。实测白字「登录」在深色水波纹理背景上，\n  普通灰度/增强对比度都读不出来，二值化才能干净分离（标题+按钮两处\n  「登录」都能认出，单次 0.13~0.30 秒）。\n• 触发规则：只在「模板两样都没把握 + 无弹窗 + 没有 TCP 会话 + 画面\n  未被遮挡」时才跑这段 OCR（已进游戏必有会话，绝不为此烧 CPU），\n  结果带 2.5 秒节流；OCR 认出「登录」即判登录页，照常走填表+点击。\n• 保险丝不变：错误弹窗仍优先处理；TCP 已连服（在游戏里）时不放行；\n  窗口被遮挡时先抢前台重判，不拿失真帧做数。可在 config 里\n  login.ocr_center_login=false 关闭。\n• 验证：单测 25/25（分类兼容/弹窗词/长行串图/开关/引擎不可用/集成）、\n  真实 WinRT 引擎端到端命中、遮挡回归 14/14、exe 冒烟通过。\n  保留 5.9.17 全部改动（登录恢复体系、预算熔断、阶梯恢复等）。"
+  "sha256": "53595d420cacfedb967474d339fc459745b6132a5b5c60b1ec745eed07f26be5",
+  "size": 66995396,
+  "notes": "5.9.21：新增「自动挖饵」，修复汇总名字错误，并为手机端提供挖饵数据接口。\n\n【5.9.19 自动挖饵】\n• 独立「自动挖饵」页：上方开关 + 咖啡键设置（1-7 号可选），下方汇总表，\n  同名鱼饵自动合并累计；支持「清空记录」。\n• 循环动作链：左键点挖 → 4.0s → Space → 1.0s → 咖啡键 → 1.4s；\n  快捷键 Ctrl+C 开启 / Ctrl+Z 关闭。\n• 开启挖饵时自动暂停其它功能的内存读取，减少性能消耗。\n• 结算画面用 OCR 识别挖到的饵并记录；新增确认按钮门控——只有屏幕\n  弹出确认按钮才记账，误读（有物品字样但无确认框）直接丢弃。\n\n【5.9.20 汇总名字错误修复】\n• 修复 OCR 抖动帧把「数量N个」读成「1朰/后朰/乁」等碎片、导致汇总\n  出现一堆错名的问题：按游戏官方名称库严格校验饵名，碎片全部拦截；\n  历史脏数据重开助手后自动从汇总消失（日志原文保留可追溯）。\n\n【5.9.21 手机挖饵页数据接口】\n• 新增 /api/dig 接口，供手机端查看挖饵运行状态与饵料汇总（本次/累计），\n  局域网与 Tailscale 两条路径均可访问，沿用令牌鉴权，不含账号密码。\n  手机端 2.8 需手动安装 APK，本次 release 的手机资产仍为 2.7。\n\n验证：挖饵解析 35/35 + 名字校验 8/8 + 手机接口 15/15 + 前端 17/17 +\n真实 HTTP 鉴权端到端通过；保留 5.9.18 全部改动（登录 OCR 兜底等）。"
 }
